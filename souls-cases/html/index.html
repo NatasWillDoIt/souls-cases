@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abandoned Souls Crate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="crate-ui" class="hidden">
+        <div class="crate-container">
+            <img id="crate-logo" src="nui://souls-cases/html/branding.png" alt="Abandoned Souls Logo (If you see this, image failed to load)" onerror="this.style.border='4px solid red';this.alt='[IMAGE NOT FOUND]';" />
+            <div id="reward-strip-container"><div id="reward-strip"></div></div>
+            <div id="legend" class="legend"></div>
+            <div id="reward" class="hidden">
+                <div id="reward-img"></div>
+                <div id="reward-label"></div>
+                <button id="close-btn" class="hidden">Close</button>
+            </div>
+            <button id="open-btn">Open Crate</button>
+        </div>
+    </div>
+    <canvas class="confetti" id="confetti-canvas"></canvas>
+    <script src="app.js"></script>
+</body>
+</html>

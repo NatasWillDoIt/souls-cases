@@ -1,0 +1,28 @@
+/* Confetti effect */
+.confetti {
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Logo styling */
+#crate-logo {
+  display: block;
+  margin: 0 auto 24px auto;
+  max-width: 220px;
+  filter: drop-shadow(0 0 16px #00fff7) drop-shadow(0 0 32px #a100ff);
+}
+
+/* Winner item glow and pulse */
+.reward-item.winner {
+  box-shadow: 0 0 32px 8px #00fff7, 0 0 64px 16px #a100ff;
+  animation: winnerPulse 1.2s infinite alternate;
+  border-radius: 12px;
+  border: 2px solid #fff;
+}
+
+@keyframes winnerPulse {
+  0% { box-shadow: 0 0 32px 8px #00fff7, 0 0 64px 16px #a100ff; }
+  100% { box-shadow: 0 0 64px 16px #00fff7, 0 0 128px 32px #a100ff; }
+}
